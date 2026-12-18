@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey folks, I'm ShannonR5462 💡
 
-<!--
-**ShannonR5462/ShannonR5462** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA engineer · Python & SQL
 
-Here are some ideas to get you started:
+Thinking in code. | Graphics programmer | Kotlin & Android | board games
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Beyond code:** Loves trail running. Weekends are for side projects and long walks.
+
+**Daily drivers:** R, C & Linux, Zig, Python & SQL, TypeScript & React, Scala, SQL
+
+**What I'm up to:** Learning Ruby and SQL; Building a small CLI tool; Around Perth.
+
+**A few things about me:** QA engineer · Python & SQL.
+
+Cheers!
